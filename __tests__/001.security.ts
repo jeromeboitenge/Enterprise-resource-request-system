@@ -1,5 +1,5 @@
 import { expect, test, describe } from '@jest/globals'
-import { comparePassword, hashPassword } from '../src/utils/Security'
+import { comparePassword, generateOTP, hashPassword } from '../src/utils/Security'
 
 describe('security ', () => {
     test('hashing password returns string', async () => {
@@ -29,5 +29,21 @@ describe('comparePasswords', () => {
         const hashed = hashPassword(password)
         const result = await comparePassword(wrongPassword, hashed)
         expect(result).toBe(false)
+    })
+    test('should be awaited properly (regression test for login bug)', async () => {
+        const password = 'TestPassword123!';
+        const hashed = hashPassword(password);
+
+        const result = await comparePassword('wrong', hashed);
+
+        expect(result).toBe(false);
+        expect(typeof result).toBe('boolean');
+    });
+
+})
+describe('testing otp generated', () => {
+    test('otp digits generated', () => {
+        expect(generateOTP()).toHaveLength(6)
+
     })
 })

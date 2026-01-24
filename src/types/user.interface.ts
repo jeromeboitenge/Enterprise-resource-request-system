@@ -12,7 +12,6 @@ export interface UserInterface {
     updatedAt?: Date;
 }
 
-// Updated to match Prisma UserRole schema
 export enum Roles {
     ADMIN = 'ADMIN',
     MANAGER = 'MANAGER',

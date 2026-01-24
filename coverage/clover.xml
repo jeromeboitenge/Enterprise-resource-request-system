@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1767976452991" clover="3.2.0">
-  <project timestamp="1767976452991" name="All files">
+<coverage generated="1769277561341" clover="3.2.0">
+  <project timestamp="1769277561341" name="All files">
     <metrics statements="1184" coveredstatements="238" conditionals="538" coveredconditionals="28" methods="161" coveredmethods="13" elements="1883" coveredelements="279" complexity="0" loc="1184" ncloc="1184" packages="10" files="49" classes="49"/>
     <package name="src">
       <metrics statements="20" coveredstatements="14" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="2"/>
@@ -1182,12 +1182,12 @@
       <file name="Security.ts" path="/home/boitenge/Desktop/Solvit_Africa/R2p/src/utils/Security.ts">
         <metrics statements="18" coveredstatements="13" conditionals="0" coveredconditionals="0" methods="8" coveredmethods="4"/>
         <line num="5" count="2" type="stmt"/>
-        <line num="6" count="5" type="stmt"/>
+        <line num="6" count="6" type="stmt"/>
         <line num="13" count="2" type="stmt"/>
-        <line num="15" count="2" type="stmt"/>
+        <line num="15" count="3" type="stmt"/>
         <line num="19" count="2" type="stmt"/>
-        <line num="21" count="1" type="stmt"/>
-        <line num="22" count="1" type="stmt"/>
+        <line num="21" count="2" type="stmt"/>
+        <line num="22" count="2" type="stmt"/>
         <line num="24" count="2" type="stmt"/>
         <line num="25" count="1" type="stmt"/>
         <line num="33" count="2" type="stmt"/>
